@@ -234,6 +234,7 @@ $ theHarvester -d <DOMAIN> -l 500 -b google -f myresults.html
 * [Instantusername](https://instantusername.com/#/) – A pretty good username checker, but like all of them, still provides false results on some social networks. For example, on Tinder it might show that the username is taken, when, in fact, it is not. Checks more than 100 networks.
 * [Checkusernames](http://checkusernames.com/) –  Another online username checker, but might have false results as well. For example, it might show that the username is not available, but when following the link you get to the 404 page (eg. Imgur, Flickr). Checks 160 social networks.
 * [Socialcatfish](https://socialcatfish.com/) – This one checks across many resources, but it takes too long to generate a report, and in the end it requires payment to unlock the report.
+* [UserSearch](https://usersearch.com/) – Manual username, email and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 * [Search.illicit.services](https://search.illicit.services/) –  Search engine for PII and leaked credentials from data brokers and breaches. Finds data leaks associated with usernames, if there are any.
 * [Social Searcher](https://www.social-searcher.com/) – Searches for username mentions on social networks.
 
